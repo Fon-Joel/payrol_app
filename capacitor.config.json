@@ -1,0 +1,25 @@
+{
+  "appId": "com.phibmat.app",
+  "appName": "PHIBMAT Campus Pro",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "server": {
+    "url": "https://app.phibmat.com",
+    "cleartext": true,
+    "allowNavigation": ["app.phibmat.com"]
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 3000,
+      "launchAutoHide": true,
+      "backgroundColor": "#ffffff",
+      "androidScaleType": "CENTER_CROP",
+      "showSpinner": true,
+      "androidSpinnerStyle": "large",
+      "iosSpinnerStyle": "small",
+      "spinnerColor": "#0d6efd"
+    }
+  }
+}
+
+
